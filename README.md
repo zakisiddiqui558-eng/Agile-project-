@@ -7,3 +7,11 @@ This project is developed as a part of an agile practical assignment to understa
 -Student B
 -Student C
 
+# Tools Used
+-Github
+-Agile bound
+-Markdown
+
+# Branching Stratergy 
+-main: stable code
+-feature branches:individual feature
